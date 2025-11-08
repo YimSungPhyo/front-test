@@ -1,35 +1,20 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import Board from './Board'; // Board 컴포넌트를 임포트합니다.
+import './App.css'; // 기본 CSS는 유지해도 좋습니다.
+
 
 function App() {
-  const [count, setCount] = useState(0)
 
-  return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
-}
+    return (
+        <div className='App'>
+        {/* Board 컴포넌트를 렌더링합니다. 
+                이 컴포넌트가 게시판의 모든 기능(폼, 목록, 상태 관리)을 담고 있습니다.
+        */}
+      
+            <Board/> 
+        </div>
+        
+    );
+};
 
-export default App
+
+export default App;
